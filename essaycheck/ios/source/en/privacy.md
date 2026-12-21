@@ -17,7 +17,7 @@ EssayCheck is an independent app. In this policy "we" and "us" mean its develope
 
 ## Your text: when it leaves your phone and where it goes
 
-Nothing is sent while you type. The text is sent only when you start a check, and only if you have said you are 18 or older, have an active subscription or free trial, and have agreed on the consent screen.
+Nothing is sent while you type. The text is sent only when you start a check, and only if you have an active subscription or free trial and have agreed on the consent screen. Tapping Agree there also confirms that you are 18 or older.
 
 | Check | What is sent | Who receives it |
 |---|---|---|
@@ -54,7 +54,7 @@ Our server does not write your text or your IP address to its logs. The request 
 
 Your draft, your check history (the text you checked together with its report) and the record of a check that is still running are stored in the app's own storage. They are protected by iOS data protection and excluded from iCloud and computer backups. **Delete all data on this phone** in Settings removes them. It does not remove what our server keeps (see above).
 
-The app also keeps small settings: your answer to the age question, the date and language of your consent, whether you have seen the introduction, and counters for App Attest. They stay until you delete the app; withdrawing consent removes the consent date. The Mixpanel and Adapty SDKs keep their own identifiers on the phone until you delete the app. Delete all data on this phone does not remove these settings or identifiers. To protect requests, the app keeps a key created by Apple's App Attest in the iPhone's Keychain; iOS can keep Keychain items after the app is deleted.
+The app also keeps small settings: the date, version and language of your consent, whether you have seen the introduction, and counters for App Attest. They stay until you delete the app; withdrawing consent removes the consent date. The Mixpanel and Adapty SDKs keep their own identifiers on the phone until you delete the app. Delete all data on this phone does not remove these settings or identifiers. To protect requests, the app keeps a key created by Apple's App Attest in the iPhone's Keychain; iOS can keep Keychain items after the app is deleted.
 
 If you share a report, it goes wherever you choose in the share sheet.
 
@@ -66,7 +66,7 @@ We use **Adapty** to run the paywall and to know whether your subscription is ac
 
 ## Analytics
 
-We use **Mixpanel**, with data stored in the European Union, to understand how the app is used. The app sends these events: introduction finished, answer to the age question, consent decision, paywall shown and closed (and where it was shown), restore result, check started (type of check and a word-count range), check finished (type and outcome), grammar fix result (whether anything changed and whether words were used), report shared, and an error code if linking the analytics identifier to Adapty fails. Each event carries the app version and build, device model, iOS version, screen size, the region and language set on the device, whether you have a subscription, and whether the app came from TestFlight or the App Store. The identifier is a random one created by the Mixpanel SDK on your phone; we also give it to Adapty, which sends subscription events (such as a trial started or renewed, with the product and price) to Mixpanel under it.
+We use **Mixpanel**, with data stored in the European Union, to understand how the app is used. The app sends these events: steps of the introduction (which screen was reached, whether it was finished or skipped, which sample report was opened), consent decision (agreed or not, and the consent version), paywall shown, how long it took to load and closed (and where it was shown), purchase result (completed, pending, cancelled or failed, the plan and, for a failure, the error code), the plan shown after a purchase, restore started and its result, check started (type of check and a word-count range), check finished (type and outcome), grammar fix result (whether anything changed and whether words were used), report opened (type, outcome, and whether it opened by itself or from the history), which parts of a report were reached and what was tapped in it (for example a source link), whether all matches could be highlighted in your text, report shared, and an error code if linking the analytics identifier to Adapty fails. Each event carries the app version and build, device model, iOS version, screen size, the region and language set on the device, whether you have a subscription, and whether the app came from TestFlight or the App Store. The identifier is a random one created by the Mixpanel SDK on your phone; we also give it to Adapty, which sends subscription events (such as a trial started or renewed, with the product and price) to Mixpanel under it.
 
 Analytics never contain your text or a report. We have turned off Mixpanel's use of your IP address to work out your location, and Mixpanel says it does not store IP addresses. Analytics start when you first open the app. To stop them, delete the app.
 
@@ -84,7 +84,7 @@ We do not track you across other companies' apps or websites, we do not show ads
 
 ## Age
 
-EssayCheck is for people 18 and older. The app asks your age before it offers a subscription, and does not let you run checks if you answer that you are under 18. By then, the analytics event with your answer and the device data the Adapty SDK sends at launch have already been sent.
+EssayCheck is for people 18 and older. Before your first check, the consent screen asks you to confirm that you are 18 or older: tapping Agree confirms it. The app does not ask for your date of birth and does not store a separate answer about your age. If you are under 18, please do not use the app.
 
 ## Changes
 
