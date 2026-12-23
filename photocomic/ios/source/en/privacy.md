@@ -16,9 +16,9 @@ PhotoComic is published by Ilia Zhiganov ("we", "us"). Contact: quicklysearch.bo
 
 ## 2. What we collect and why
 
-**Photos and hero names.** When you make a book, you pick a photo from your library and type the hero's name. Before a photo leaves your iPhone, the app resizes it and removes its metadata, such as location. A check that the photo shows one face runs on your iPhone and sends nothing. The photo and name are used for safety checks and to draw your book; the name appears in the speech bubbles and on the cover. We also receive the story you chose and the book language, which follows the language of the app.
+**Photos and hero names.** When you make a book, you pick a photo from your library and type the hero's name. Before a photo leaves your iPhone, the app resizes it and removes its metadata, such as location. A check that the photo shows one face runs on your iPhone and sends nothing. The photo and name are used for safety checks and to create your book; the name appears in the title on the cover. We also receive the story you chose and the book language, which follows the language of the app.
 
-**Safety checks.** Names, photos and drawn pages are checked automatically for inappropriate content. The checks can make mistakes. If a name or photo is refused, we keep a record of the refusal, without the photo or the name itself, to prevent repeated misuse.
+**Safety checks.** Names, photos and drawn pages are checked automatically for inappropriate content. The checks can make mistakes. If our server refuses a name because it contains a blocked word, or a photo because of inappropriate content, we keep a record of the refusal, without the photo or the name itself, to prevent repeated misuse.
 
 **Your books.** Our server keeps a record of each book: the story, language, hero name and role, and the drawing status. The finished pages are downloaded to your iPhone and kept there. If you share a book as a PDF, it goes to the destination you choose.
 
@@ -28,7 +28,7 @@ PhotoComic is published by Ilia Zhiganov ("we", "us"). Contact: quicklysearch.bo
 
 **Usage and diagnostic data.** The app sends Mixpanel events about how the app is used, for example that a screen was shown, a book was started or finished, a purchase succeeded, or an error occurred (as an error code), along with approximate durations, app version, device model, iOS version, language and region settings. These events do not contain your photos, hero names, page images or report comments. Location by IP address is turned off in Mixpanel. Adapty receives device information (such as model, iOS version, language, time zone and a vendor identifier) and, for measuring Apple Ads campaigns, Apple's attribution token.
 
-**Reports and support.** If you report a page, we receive the book and page, the reason you chose and an optional comment. If you email us, we receive your email address and message.
+**Reports and support.** If you report a page, we receive the book ID, the page number, the reason you chose and an optional comment. If you email us, we receive your email address and message.
 
 **IP address.** Our server uses your IP address to limit how often requests can be made; these counters are deleted within about two hours. Our hosting provider and the services your iPhone connects to directly receive your IP address as part of the connection.
 
